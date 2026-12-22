@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="278" viewBox="0 0 1200 278" role="img" aria-labelledby="title desc">
-  <title id="title">heracles.jo — 소프트웨어 엔지니어</title>
-  <desc id="desc">직접 구현하는 소프트웨어 엔지니어링, 엔터프라이즈 솔루션 개발 및 플랫폼 아키텍처</desc>
+  <title id="title">heracles.jo — 소프트웨어 엔지니어 및 시스템 개발자</title>
+  <desc id="desc">소프트웨어 엔지니어링, 금융 시스템, 엔터프라이즈 솔루션 및 플랫폼 엔지니어링</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0E203A"/>
@@ -35,8 +35,8 @@
     <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Arial, sans-serif">
       <rect x="54" y="49" width="72" height="4" rx="2" fill="url(#accent)"/>
       <text x="54" y="118" font-size="62" font-weight="750" letter-spacing="-2" fill="#F1F5F9">heracles<tspan fill="#5EEAD4">.jo</tspan></text>
-      <text x="57" y="160" fill="#C9E5F8" font-size="25" font-weight="600">직접 구현하는 소프트웨어 엔지니어</text>
-      <text x="57" y="194" fill="#94AEC1" font-size="19">엔터프라이즈 솔루션 개발 · 플랫폼 아키텍처</text>
+      <text x="57" y="160" fill="#C9E5F8" font-size="25" font-weight="600">소프트웨어 엔지니어 · 시스템 개발자</text>
+      <text x="57" y="194" fill="#94AEC1" font-size="19">엔터프라이즈 소프트웨어 · 금융 시스템 · 플랫폼 엔지니어링</text>
       <text x="57" y="235" font-size="15" font-weight="550" letter-spacing="0.5" fill="#65B6EB">설계 · 구현 · 배포 · 지속적인 발전</text>
     </g>
   </g>
