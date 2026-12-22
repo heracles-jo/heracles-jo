@@ -20,7 +20,7 @@ to production delivery, performance, and continuous evolution.
 
 I'm a hands-on software engineer who designs, develops, and evolves enterprise software solutions. I work across the entire product lifecycle — from requirements and architecture to writing code, debugging complex systems, testing, performance optimization, delivery, and production reliability.
 
-My engineering focus is building scalable backend systems and enterprise middleware, with an emphasis on practical implementation, maintainable code, and operational excellence. I'm also exploring how AI-native engineering can improve the way we build and deliver software.
+I develop enterprise software solutions with Java and Spring Boot, including backend services, REST APIs, integration platforms, and middleware. My engineering focus is practical implementation, scalable system design, maintainable code, and operational excellence. I'm also exploring how AI-native engineering can improve the way we build and deliver software.
 
 I believe good architecture is proven through working software.
 
@@ -28,16 +28,20 @@ I believe good architecture is proven through working software.
 
 | Domain | Areas of focus |
 | :--- | :--- |
-| **Product & Solution Development** | Backend engineering, enterprise software, API design, product lifecycle, control planes |
+| **Product & Solution Development** | Java, Spring Boot, backend engineering, REST APIs, product lifecycle, control planes |
 | **Platform & Integration** | API gateways, ESB, middleware, protocol adapters, API management, enterprise integration |
 | **Distributed Systems** | Event-driven architecture, messaging, microservices, high-throughput systems |
 | **AI Engineering** | Multi-agent orchestration, agentic workflows, MCP, context and knowledge engineering |
 | **Cloud & Infrastructure** | Hybrid deployments, containers, Kubernetes, infrastructure automation |
 | **Reliability & Delivery** | Observability, resilience, CI/CD, automated quality gates, architecture governance |
 
-## What I'm building and exploring
+## What I build
 
-- **Enterprise software solutions** — developing integration platforms, gateway capabilities, and high-performance backend services.
+- **Enterprise software solutions** — Java and Spring Boot applications, REST APIs, backend services, and enterprise integration platforms.
+- **Middleware and gateway platforms** — protocol integration, API management, messaging, and high-performance services.
+
+## What I'm exploring
+
 - **AI-native SDLC** — integrating AI coding agents into architecture, development, review, testing, and delivery.
 - **Agent orchestration** — coordinating specialized agents with shared context, evaluation, and human oversight.
 - **Engineering knowledge systems** — making technical decisions, documentation, and organizational knowledge reusable.
@@ -49,7 +53,7 @@ I believe good architecture is proven through working software.
 
 ![Java](https://img.shields.io/badge/Java-334155?style=flat-square&logo=openjdk&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-0891B2?style=flat-square&logo=go&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-2D6A4F?style=flat-square&logo=spring&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-2D6A4F?style=flat-square&logo=springboot&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2563EB?style=flat-square&logo=docker&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Apache_Kafka-334155?style=flat-square&logo=apachekafka&logoColor=white)
