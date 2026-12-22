@@ -1,4 +1,5 @@
 <div align="center">
+  <p><strong>English</strong> · <a href="https://github.com/heracles-jo/heracles-jo/blob/main/README.ko.md">한국어</a></p>
   <img src="assets/profile-banner.svg" width="100%" alt="heracles.jo — Hands-on Software Engineer, Enterprise Solution Developer and Platform Architect" />
   <p><strong>Design systems that scale. Build software that works. Deliver with confidence.</strong></p>
 </div>
