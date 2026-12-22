@@ -2,11 +2,12 @@
 
 # Heracles Jo
 
-**Software Engineering · Platform Architecture · AI-Native Engineering**
+**Hands-on Software Engineer · Enterprise Solution Developer · Platform Architect**
 
-Designing resilient systems, building intelligent developer platforms,<br />
-and turning complex engineering problems into maintainable solutions.
+Building real-world enterprise software, from architecture and implementation<br />
+to production delivery, performance, and continuous evolution.
 
+![Software Development](https://img.shields.io/badge/Software_Development-2563EB?style=flat-square)
 ![Platform Architecture](https://img.shields.io/badge/Platform_Architecture-0F172A?style=flat-square)
 ![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-0F172A?style=flat-square)
 ![AI-Native Engineering](https://img.shields.io/badge/AI--Native_Engineering-2563EB?style=flat-square)
@@ -17,22 +18,26 @@ and turning complex engineering problems into maintainable solutions.
 
 ## About me
 
-I'm a software engineer focused on enterprise platforms, distributed systems, and AI-native software engineering. I approach software as an end-to-end system — from architecture and implementation to delivery, reliability, and long-term evolution.
+I'm a hands-on software engineer who designs, develops, and evolves enterprise software solutions. I work across the entire product lifecycle — from requirements and architecture to writing code, debugging complex systems, testing, performance optimization, delivery, and production reliability.
 
-My interest is not simply in adopting new technologies, but in making them work together to solve meaningful engineering problems at scale.
+My engineering focus is building scalable backend systems and enterprise middleware, with an emphasis on practical implementation, maintainable code, and operational excellence. I'm also exploring how AI-native engineering can improve the way we build and deliver software.
+
+I believe good architecture is proven through working software.
 
 ## Engineering domains
 
 | Domain | Areas of focus |
 | :--- | :--- |
-| **Platform & Integration** | API gateways, ESB, middleware, API management, enterprise integration |
+| **Product & Solution Development** | Backend engineering, enterprise software, API design, product lifecycle, control planes |
+| **Platform & Integration** | API gateways, ESB, middleware, protocol adapters, API management, enterprise integration |
 | **Distributed Systems** | Event-driven architecture, messaging, microservices, high-throughput systems |
 | **AI Engineering** | Multi-agent orchestration, agentic workflows, MCP, context and knowledge engineering |
 | **Cloud & Infrastructure** | Hybrid deployments, containers, Kubernetes, infrastructure automation |
 | **Reliability & Delivery** | Observability, resilience, CI/CD, automated quality gates, architecture governance |
 
-## What I'm exploring
+## What I'm building and exploring
 
+- **Enterprise software solutions** — developing integration platforms, gateway capabilities, and high-performance backend services.
 - **AI-native SDLC** — integrating AI coding agents into architecture, development, review, testing, and delivery.
 - **Agent orchestration** — coordinating specialized agents with shared context, evaluation, and human oversight.
 - **Engineering knowledge systems** — making technical decisions, documentation, and organizational knowledge reusable.
@@ -62,8 +67,9 @@ My interest is not simply in adopting new technologies, but in making them work 
 
 ## Engineering philosophy
 
-> Architecture is not about adding complexity. It is about making complexity manageable.
+> Great software is where sound architecture meets disciplined implementation.
 
+- Build working software that solves real problems, not architecture for its own sake.
 - Design for change, not just for today's requirements.
 - Treat reliability, security, and observability as architectural concerns.
 - Automate repeatable work; keep human judgment where it matters.
@@ -73,7 +79,7 @@ My interest is not simply in adopting new technologies, but in making them work 
 
 <div align="center">
 
-**Interested in platform engineering, distributed systems, and the future of AI-powered software development?**
+**Interested in enterprise software development, platform engineering, distributed systems, or AI-native engineering?**
 
 [Explore my repositories](https://github.com/heracles-jo?tab=repositories) · [Connect on GitHub](https://github.com/heracles-jo)
 
