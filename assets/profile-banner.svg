@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="278" viewBox="0 0 1200 278" role="img" aria-labelledby="title desc">
+  <title id="title">heracles.jo — Software Engineer</title>
+  <desc id="desc">Hands-on software engineering, enterprise solution development and platform architecture.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E203A"/>
+      <stop offset=".65" stop-color="#091522"/>
+      <stop offset="1" stop-color="#10343C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8AB5C9" stroke-opacity=".055"/>
+    </pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="1198" height="276" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="278" fill="url(#background)"/>
+    <rect width="1200" height="278" fill="url(#grid)"/>
+    <path d="M0 0H1200" stroke="url(#accent)" stroke-width="5"/>
+    <g transform="translate(824 15)" fill="none" stroke-linejoin="round">
+      <path d="M156 17L286 82 156 147 26 82Z M156 17V147 M26 82H286" stroke="#4CA6D8" stroke-opacity=".22"/>
+      <path d="M156 58L286 123 156 188 26 123Z" fill="#102A3A" fill-opacity=".68" stroke="#4388A5" stroke-opacity=".54"/>
+      <path d="M156 103L286 168 156 233 26 168Z" fill="#0B2534" fill-opacity=".84" stroke="#2DD4BF" stroke-opacity=".72" stroke-width="1.7"/>
+      <path d="M156 17V103 M26 82V168 M286 82V168 M156 147V233" stroke="#74B8F2" stroke-opacity=".48" stroke-dasharray="4 6"/>
+      <path d="M156 103V233 M26 168H286 M91 136L221 201 M221 136L91 201" stroke="#2DD4BF" stroke-opacity=".23"/>
+      <g fill="#9CE7F5" stroke="#0B2534" stroke-width="2">
+        <circle cx="156" cy="17" r="5"/><circle cx="26" cy="82" r="4"/><circle cx="286" cy="82" r="4"/>
+        <circle cx="156" cy="103" r="5"/><circle cx="26" cy="168" r="5"/><circle cx="286" cy="168" r="5"/><circle cx="156" cy="233" r="5"/>
+      </g>
+      <circle cx="156" cy="168" r="7" fill="#2DD4BF" stroke="#CFFAFE" stroke-width="1.5"/>
+    </g>
+    <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif">
+      <rect x="54" y="49" width="72" height="4" rx="2" fill="url(#accent)"/>
+      <text x="54" y="118" font-size="62" font-weight="750" letter-spacing="-2" fill="#F1F5F9">heracles<tspan fill="#5EEAD4">.jo</tspan></text>
+      <text x="57" y="160" fill="#C9E5F8" font-size="25" font-weight="600">Hands-on Software Engineer</text>
+      <text x="57" y="194" fill="#94AEC1" font-size="19">Enterprise Solution Development · Platform Architecture</text>
+      <text x="57" y="235" font-size="15" font-weight="550" letter-spacing="1.8" fill="#65B6EB">DESIGN. BUILD. SHIP. EVOLVE.</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="1198" height="276" rx="18" fill="none" stroke="#36536B" stroke-opacity=".75"/>
+</svg>
