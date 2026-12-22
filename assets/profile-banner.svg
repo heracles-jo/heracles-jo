@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="278" viewBox="0 0 1200 278" role="img" aria-labelledby="title desc">
-  <title id="title">heracles.jo — Software Engineer</title>
-  <desc id="desc">Hands-on software engineering, enterprise solution development and platform architecture.</desc>
+  <title id="title">heracles.jo — Software Engineer &amp; Systems Builder</title>
+  <desc id="desc">Software engineering, financial systems, enterprise solutions and platform engineering.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0E203A"/>
@@ -35,8 +35,8 @@
     <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif">
       <rect x="54" y="49" width="72" height="4" rx="2" fill="url(#accent)"/>
       <text x="54" y="118" font-size="62" font-weight="750" letter-spacing="-2" fill="#F1F5F9">heracles<tspan fill="#5EEAD4">.jo</tspan></text>
-      <text x="57" y="160" fill="#C9E5F8" font-size="25" font-weight="600">Hands-on Software Engineer</text>
-      <text x="57" y="194" fill="#94AEC1" font-size="19">Enterprise Solution Development · Platform Architecture</text>
+      <text x="57" y="160" fill="#C9E5F8" font-size="25" font-weight="600">Software Engineer &amp; Systems Builder</text>
+      <text x="57" y="194" fill="#94AEC1" font-size="19">Enterprise Software · Financial Systems · Platform Engineering</text>
       <text x="57" y="235" font-size="15" font-weight="550" letter-spacing="1.8" fill="#65B6EB">DESIGN. BUILD. SHIP. EVOLVE.</text>
     </g>
   </g>
